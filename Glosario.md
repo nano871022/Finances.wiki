@@ -1,7 +1,14 @@
-###Cuota Variable
-###Cuota Fija
-###Tasa Variable
-###Cuota 
-###Tasa
-###Valor Crédito
-###periodo
+### Cuota Variable
+
+### Cuota Fija
+
+### Tasa Variable
+
+### Cuota 
+
+### Tasa
+
+### Valor Crédito
+
+### periodo
+
