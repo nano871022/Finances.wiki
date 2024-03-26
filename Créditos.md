@@ -13,3 +13,9 @@ Pero usualmente los créditos tiene más valores asignados como seguros por lo c
 También puede agregarle valores adicionales que estos se aplican al crédito al valor capital y esto modificara a partir del periodo agregado nel valor a capital y las cuotas en las cuales finalizan también cambiaran ya que estas se reducirán en el tiempo.
 
 Además tenemos otra opción para tener periodos de gracia que a veces los bancos ofrecen para no pagar nada del crédito por algunos meses.
+
+Tiene las siguientes acciones
+
+* Listado de créditos
+* Periodos de cada mes con créditos y valores pagádos
+* Agregar crédito
