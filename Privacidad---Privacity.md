@@ -1,0 +1,11 @@
+Esta aplicación es de uso personal, la aplicación no tiene la capacidad de compartir su información, todo queda almacenado en el dispositivo que es instalado y en el cual es ejecutado.
+
+Esta aplicación tiene la capacidad de leer los mensajes de texto de su dispositivo pero solo aquellos que sean configurados en los módulos de SMS los cuales usan la información para extraer el valor, la descripción y la fecha de la compara o pago realizado, pero esta configuración es suministrada por el usuario y no se comparte esta información con nadie y solo es suya.
+
+También tiene la capacidad de almacenar una copia de la información que se almacena pero solo en su cuenta de Google Drive, es un almacenamiento ofrecido por google para almacenar información de la aplicación utilizada a especie de backup por si necesita restablecer esta información en otro dispositivo, pero como tal solo es almacenado en su cuenta de google drive en la cual usted es el que administra esta información y por  lo tanto la aplicación no usa esta información que no sea para su dispositivo en el cual la tiene instalado. 
+
+_This application is for personal use, the application does not have ability to shared your information, all keep save in your device in which was installed and which is runing._
+
+_This application have ability to read sms from your device but it just read whose will be setting in the SMS module which use the information to get value, description and date of pucharse or payment made, but this setting is supplied by user and it does not shared the information with anybody and it just your data._
+
+_Too it has ability to save a copy of information that was saved in device but it just saved in your Google Drive account, it's a repository supplied by Google for save information about applications, it look like a backup , maybe if it necessary for restablecement this information in other device, but it just a repository for your google drive account int which you management this information and therefore the application does not use this information that it is not for your device in which is not installed._
