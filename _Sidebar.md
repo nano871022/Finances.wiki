@@ -15,3 +15,5 @@
 [Glosario](https://github.com/nano871022/Finances/wiki/Glosario)
 
 [Privacidad Privacity](https://github.com/nano871022/Finances/wiki/Privacidad---Privacity)
+
+[Lista Tareas](https://github.com/nano871022/Finances/wiki/Lista-Desarrollos)
