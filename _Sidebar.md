@@ -1,5 +1,9 @@
 [Home](https://github.com/nano871022/Finances/wiki)
+
 [Simulador Crédito Cuota Fija](https://github.com/nano871022/Finances/wiki/Simulador-Cr%C3%A9dito-Cuota-Fija)
+
 [conditional](https://github.com/nano871022/Finances/wiki/conditional)
+
 [Glosario](https://github.com/nano871022/Finances/wiki/Glosario)
+
 [Privacidad Privacity](https://github.com/nano871022/Finances/wiki/Privacidad---Privacity)
