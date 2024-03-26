@@ -1,4 +1,4 @@
-[Home][Home]
+[Principal][Home]
 
 [Simulador Crédito Cuota Fija](https://github.com/nano871022/Finances/wiki/Simulador-Cr%C3%A9dito-Cuota-Fija)
 
