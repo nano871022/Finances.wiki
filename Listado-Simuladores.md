@@ -4,3 +4,5 @@ Las acciones que puede realizar
 
 * Eliminar
 * Ver amortización
+
+![Simulation list](https://github.com/nano871022/Finances/blob/master/lista-save.png)
