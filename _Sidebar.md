@@ -3,6 +3,7 @@
 - [Simulador Crédito Cuota Fija](https://github.com/nano871022/Finances/wiki/Simulador-Cr%C3%A9dito-Cuota-Fija)
 - [Simulador Crédito Cuota Variable](https://github.com/nano871022/Finances/wiki/Simulador-Cuota-Variable)
 - [Pagos](https://github.com/nano871022/Finances/wiki/Pagos)
+- [Créditos](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
 
 [conditional](https://github.com/nano871022/Finances/wiki/conditional)
 
