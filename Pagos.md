@@ -8,8 +8,3 @@ Tiene las siguientes acciones
 * Listado de compras
 * Periodos con compras
 * Agregar compra
-
-Tiene las siguientes configuraciones
-
-* Cuentas
-> * Ingresos
