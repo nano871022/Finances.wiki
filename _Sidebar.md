@@ -10,9 +10,9 @@
 - [Tarjeta de Crédito](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
 - [Básicos](https://github.com/nano871022/Finances/wiki/Basicos)
 
-[conditional](https://github.com/nano871022/Finances/wiki/conditional)
-
 [Glosario](https://github.com/nano871022/Finances/wiki/Glosario)
+
+[conditional](https://github.com/nano871022/Finances/wiki/Condicion---Conditional)
 
 [Privacidad Privacity](https://github.com/nano871022/Finances/wiki/Privacidad---Privacity)
 
