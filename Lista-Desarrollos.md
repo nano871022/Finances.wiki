@@ -6,15 +6,15 @@ Lista de pendientes de mejoras y nuevas funcionalidades
 > Esta opción puede crearse multiples configuraciones para leer diferentes tipos de mensajes de los números del cual se llegan, además se pueden gardar para cargar compras normales, avances y compras de cartera.
 > Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
 
-- [ ] Migración Pagos Nueva Interfaz 
+- [ ] Migración Pagos Nueva Interfaz  - progress
 - [ ] Lector SMS Pagos
 > [!NOTE]
 > El lector de SMS necesita realizarse con [expresiones regulares](https://www.adictosaltrabajo.com/2015/01/29/regexsam/) 
 > Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
 
 - [ ] Migración Créditos Nueva Interfaz
-- [ ] Migración Lista Pagos Nueva Interfaz
-- [ ] Migración Lista Periodos de Pagos Nueva Interfaz
+- [ ] Migración Lista Créditos Nueva Interfaz
+- [ ] Migración Lista Periodos de Créditos Nueva Interfaz
 - [ ] Migración Navegación Nueva Interfaz
 - [ ] DIAN Impuesto simulador
 > [!NOTE]
