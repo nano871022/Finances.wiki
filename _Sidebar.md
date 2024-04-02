@@ -12,8 +12,8 @@
 
 [Glosario](https://github.com/nano871022/Finances/wiki/Glosario)
 
-[conditional](https://github.com/nano871022/Finances/wiki/Condicion---Conditional)
+[Condicion/Conditional](https://github.com/nano871022/Finances/wiki/Condiciones---Conditional)
 
-[Privacidad Privacity](https://github.com/nano871022/Finances/wiki/Privacidad---Privacity)
+[Privacidad/Privacity](https://github.com/nano871022/Finances/wiki/Privacidad---Privacity)
 
 [Lista Tareas](https://github.com/nano871022/Finances/wiki/Lista-Desarrollos)
