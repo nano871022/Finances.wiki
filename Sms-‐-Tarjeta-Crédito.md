@@ -1,0 +1,3 @@
+En esta tarea se puede agregar diferentes configuraciones para leer mensajes sms de un número especifico, esta tarea usa expresiones regulares para obtener tres valores del mensaje los cuales son nombre compra, valor compra y fecha compra, con esto se pueden cargar los pagos automáticamente para evitar agregarlos manualmente. 
+Solo en los casos de que se paga a cuotas se debe editar el pago y agregar las cuotas en que se pago esa compra debido a que este valor no se obtiene desde el sms.
+Por otro los pagos que se configuren para avances de crédito automáticamente se cargan al número de cuotas configurado en tasa de crédito para avances. 
