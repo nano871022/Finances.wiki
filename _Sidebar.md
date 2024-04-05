@@ -7,6 +7,7 @@
 
 - [Pagos](https://github.com/nano871022/Finances/wiki/Pagos)
     - [Cuentas](https://github.com/nano871022/Finances/wiki/Cuentas)
+    - [Lector Sms Pagos](https://github.com/nano871022/Finances/wiki/SMS)
 - [Créditos](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
 - [Tarjeta de Crédito](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
 - [Básicos](https://github.com/nano871022/Finances/wiki/Basicos)
