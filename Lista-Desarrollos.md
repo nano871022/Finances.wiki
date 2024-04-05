@@ -7,11 +7,13 @@ Lista de pendientes de mejoras y nuevas funcionalidades
 > Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
 
 - [ ] Migración Pagos Nueva Interfaz  - progress
-- [ ] Lector SMS Pagos
+- [ ] Lector SMS Pagos -  progress
 > [!NOTE]
 > El lector de SMS necesita realizarse con [expresiones regulares](https://www.adictosaltrabajo.com/2015/01/29/regexsam/) 
 > Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
-
+- [ ] Connect to Google Drive para realizar Backup/Restore BD - progress
+> [!NOTE]
+> Se realiza la conexion a google drive para realizar backup y restauracion de la base de datos para poder cargar los datos en otros dispositivos
 - [ ] Migración Créditos Nueva Interfaz
 - [ ] Migración Lista Créditos Nueva Interfaz
 - [ ] Migración Lista Periodos de Créditos Nueva Interfaz
