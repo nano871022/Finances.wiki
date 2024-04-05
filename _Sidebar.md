@@ -6,6 +6,7 @@
     - [Listado Simulaciones](https://github.com/nano871022/Finances/wiki/Listado-Simuladores)
 
 - [Pagos](https://github.com/nano871022/Finances/wiki/Pagos)
+    - [Cuentas](https://github.com/nano871022/Finances/wiki/Cuentas)
 - [Créditos](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
 - [Tarjeta de Crédito](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
 - [Básicos](https://github.com/nano871022/Finances/wiki/Basicos)
