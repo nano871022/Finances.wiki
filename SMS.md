@@ -1,1 +1,3 @@
 Se realiza para poder leer los mensajes de texto de un número en especifico y cargar los mensajes con los pagos realizados para la cuenta en especifica, el mensaje es analizado con expresiones regulares que deben ser cargadas por el usuario, de estos mensajes se deben sacar tres valores , la fecha de la compra, el nombre de la compra y el valor de la compra.
+
+<img src="https://github.com/nano871022/Finances/blob/images-wiki/sms_paid_1.png" width="250"/>
