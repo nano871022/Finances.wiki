@@ -1,4 +1,5 @@
-<table >
+<table align="center" >
+<thead>
 <tr>
 <th rowspan="2">
 
@@ -23,5 +24,6 @@
 Personal Finances  Since 2022
 </th>
 </tr>
+</thead>
 </table>
 
