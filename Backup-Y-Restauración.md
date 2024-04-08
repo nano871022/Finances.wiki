@@ -10,4 +10,4 @@ La aplicación tiene la habilidad de realizar el backup y restauración de la da
 This application has able to make a backup and restore the data that it has been keep in the google drive account by user to it can use in multiples devices and it can have a copy data ever secure  already that this application don't keep data into other than the user device that used it
 </td></tr>
 </tbody>
-</table>7
+</table>
