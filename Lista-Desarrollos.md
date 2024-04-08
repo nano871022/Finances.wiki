@@ -11,9 +11,13 @@ Lista de pendientes de mejoras y nuevas funcionalidades
 > [!NOTE]
 > El lector de SMS necesita realizarse con [expresiones regulares](https://www.adictosaltrabajo.com/2015/01/29/regexsam/) 
 > Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
-- [ ] Connect to Google Drive para realizar Backup/Restore BD - progress
+- [ ] Connect to Google Drive para realizar Backup/Restore BD - pending
 > [!NOTE]
 > Se realiza la conexion a google drive para realizar backup y restauracion de la base de datos para poder cargar los datos en otros dispositivos
+
+> [!WARNING]
+> La tarea ya se encuentra realizada pero no se ha logrado que el usuario de la aplicación pueda logearse
+
 - [ ] Migración Créditos Nueva Interfaz
 - [ ] Migración Lista Créditos Nueva Interfaz
 - [ ] Migración Lista Periodos de Créditos Nueva Interfaz
