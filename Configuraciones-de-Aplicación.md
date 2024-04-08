@@ -1,0 +1,1 @@
+Se muestran las opciones de configuración generales para la aplicación
