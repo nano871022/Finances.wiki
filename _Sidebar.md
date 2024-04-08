@@ -54,6 +54,8 @@
 
 [Backup y Restauración](https://github.com/nano871022/Finances/wiki/Backup-Y-Restauraci%C3%B3n)
 
+[Configuraciones de Aplicación](https://github.com/nano871022/Finances/wiki/Configuraciones-de-Aplicaci%C3%B3n)
+
 [Glosario](https://github.com/nano871022/Finances/wiki/Glosario)
 
 [Condicion/Conditional](https://github.com/nano871022/Finances/wiki/Condiciones---Conditional)
