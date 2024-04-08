@@ -2,7 +2,7 @@
 <tbody>
 <tr>
 <td>
-<img src="https://github.com/nano871022/Finances/blob/images-wiki/login_1.png" height="400" width="500"/>
+<img src="https://github.com/nano871022/Finances/blob/images-wiki/login_1.png" width="500"/>
 </td><td valign="top">
 La aplicación tiene la habilidad de realizar el backup y restauración de la data que se ha almacenado en la cuenta de google drive del usuario para poder de esta manera usarla en múltiples dispositivos y tener una copia de los datos siempre segura ya que esta aplicación no almacena datos en ningún sitio que no sea el dispositivo del usuario que la esta utilizando.
 </td>
