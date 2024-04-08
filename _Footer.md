@@ -1,7 +1,7 @@
 <table align="center" >
-<thead>
+<tbody>
 <tr>
-<th rowspan="2">
+<td rowspan="2">
 
 - App Personal Finances 
   - Simuladores
@@ -18,12 +18,12 @@
       - Configuraciones
     - Lectura Sms
 
-</th>
+</td>
 
-<th>
+<td valign="top" align="right">
 Personal Finances  Since 2022
-</th>
+</td>
 </tr>
-</thead>
+</tbody>
 </table>
 
