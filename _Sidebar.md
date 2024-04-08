@@ -11,6 +11,10 @@
 </li>
 </ul>
 </details>
+<hr>
+
+[Proyecciones](https://github.com/nano871022/Finances/wiki/Proyecciones)
+
 <hr/>
 <details>
 <summary>
