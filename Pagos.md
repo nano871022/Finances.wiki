@@ -8,3 +8,5 @@ Tiene las siguientes acciones
 * Listado de compras
 * Periodos con compras
 * Agregar compra
+
+<img src="https://github.com/nano871022/Finances/blob/images-wiki/monthly_paid1.png" width="150"/>
