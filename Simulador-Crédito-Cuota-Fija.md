@@ -1,4 +1,11 @@
+<table><tbody><tr><td rowspan="2">
+
+ <img src="https://github.com/nano871022/Finances/blob/images-wiki/simulador_credito_fq1.png" width="200"/>
+
+</td><td>
 En el simulador de cuota fija podrás agregar
+</td></tr><tr><td valign="top">
+
 * Valor crédito
 * Valor Tasa
 * Tiempo en meses
@@ -10,4 +17,6 @@ Al realizar el calculo nos mostrara
 * Valor interés de la cuota
 * Tabla de amortización
 
+</td></tr><tr><td colspan="2">
 Podrás almacenar esto para ser verificado en otro momento o tenerlo de referencia para toma de deciciones
+</td></tr></tbody></table>
