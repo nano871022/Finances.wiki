@@ -19,3 +19,5 @@ Tiene las siguientes acciones
 * Listado de créditos
 * Periodos de cada mes con créditos y valores pagádos
 * Agregar crédito
+
+<img src="https://github.com/nano871022/Finances/blob/images-wiki/montly_tc1.png" width="150"/>
