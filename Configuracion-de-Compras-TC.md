@@ -1,26 +1,53 @@
 # Configuración de compras — Tarjeta de Crédito
 
 ## Objetivo
-Mostrar y configurar los ajustes que afectan a la creación y gestión de compras con tarjeta de crédito: switch Simulador, días de lectura SMS/Email, botón Leer correo electrónico y diálogo de consentimiento de Gmail.
+Mostrar y configurar los ajustes que afectan a la creación y gestión de compras con tarjeta de crédito: switch Simulador, días de lectura SMS/Email, botón Leer correo electrónico y diálogo de consentimiento de Gmail, con los textos exactos de la app.
 
 ## Ruta desde el inicio
 Popup de configuración de compras en la lista de compras (icono de ajustes en cada compra) o desde **Configuración (barra superior) > Tarjetas de Crédito > Configuraciones**.
 
 ## Qué muestra
-El popup contiene:
+El popup contiene los siguientes elementos, en orden de aparición:
 
-1. **Simulador:** switch que activa una simulación de cambios de cuotas sin afectar los registros; los cambios quedan en memoria y se descartan al cerrar.
-2. **Días de lectura SMS:** campo numérico visible si hay reglas SMS activas; indica cuántos días hacia atrás leer al validar o cargar por lotes.
-3. **Días de lectura correo:** campo numérico visible si hay reglas de correo activas; mismo concepto que SMS.
-4. **Leer correo electrónico:** botón que valida el permiso de Gmail, abre el diálogo de consentimiento si es necesario y lee los correos de los últimos días configurados para crear compras coincidentes.
-5. **Popup Recap:** muestra indicadores del período actual:
-   - Total compras / Recurrentes / a 1 cuota / a cuotas.
-   - Pendiente, cuota, capital actual/cuotas/total.
-   - Interés actual/cuotas/total.
-   - Cuotas por vencer y valor total.
-   - Próximas a vencer y valor total.
+### 1. Switch Simulador
+- **Etiqueta/Label:** `R.string.simulator` = "Simulador"
+- **Descripción:** `R.string.description_simulator` = "Permite realizar simulaciones de cambios de cuotas sin que afecte los registros; esto queda en memoria y se eliminan cuando se cambie el botón o se cierre la aplicación"
+- **Estado:** On/Off; persiste en `simulatorState` y `prefs.simulator`
 
-## Acciones
+### 2. Campo Días leer SMS
+- **Etiqueta/Label:** `R.string.days_sms_read` = "Días leer SMS"
+- **Cuándo aparece:** Solo si hay reglas SMS activas (`hasActiveSms()`)
+- **Función:** Indica cuántos días hacia atrás leer al validar o cargar por lotes
+- **Persistencia:** `prefs.creditCardSMSDaysRead`
+
+### 3. Campo Días leer Correo Electrónico
+- **Etiqueta/Label:** `R.string.days_email_read` = "Días leer Correo Electrónico"
+- **Cuándo aparece:** Solo si hay reglas de correo activas (`hasActiveEmail()`)
+- **Función:** Mismo concepto que días SMS, pero para correos
+- **Persistencia:** `prefs.creditCardEmailDaysRead`
+
+### 4. Botón Leer correo electrónico
+- **Etiqueta/Label:** `R.string.read_email` (visible solo cuando `hasActiveEmail` es true)
+- **Función:** Valida el permiso de Gmail, abre el diálogo de consentimiento si es necesario y lee los correos de los últimos días configurados para crear compras coincidentes
+- **Flujo si falta permiso:** Muestra aviso y botón **Ir a Inicio de Sesión**; al aceptar el diálogo de consentimiento, reintenta la lectura y crea las compras
+
+### 5. Popup Recap (indicadores del período)
+Muestra al final del popup los siguientes indicadores del período actual:
+
+| Indicador | Descripción |
+|-----------|-------------|
+| **Total compras** | Número total de compras del período |
+| **Recurrentes** | Cantidad de compras recurrentes |
+| **a 1 cuota** | Compras realizadas a una sola cuota |
+| **a cuotas** | Compras a múltiples cuotas |
+| **Pendiente** | Monto aún por pagar |
+| **Cuota** | Valor de la cuota actual |
+| **Capital actual/cuotas/total** | Desglose de capital y cuotas |
+| **Interés actual/cuotas/total** | Desglose de intereses |
+| **Cuotas por vencer** | Cuotas que quedan por pagar |
+| **Valor total** | Valor total de las compras pendientes |
+
+### Acciones
 - Marcar/desmarcar el switch **Simulador**.
 - Ajustar los números de días de lectura SMS y correo.
 - Pulsar **Leer correo electrónico**: si faltan permisos, muestra aviso y botón **Ir a Inicio de Sesión**; al aceptar el diálogo de consentimiento, reintenta la lectura y crea las compras.
