@@ -1,65 +1,55 @@
+# App Finanzas
+
 [Principal](Home)
-<details>
-<summary><a href="https://github.com/nano871022/Finances/wiki/Simuladores">Simuladores</a> </summary>
-<ul>
-<li>
-    <a href="https://github.com/nano871022/Finances/wiki/Simulador-Cr%C3%A9dito-Cuota-Fija">Simulador Crédito Cuota Fija</a>
-</li><li>
-    <a href="https://github.com/nano871022/Finances/wiki/Simulador-Cuota-Variable">Simulador Crédito Cuota Variable</a>
-</li><li>
-    <a href="https://github.com/nano871022/Finances/wiki/Listado-Simuladores">Listado Simulaciones</a>
-</li>
-</ul>
-</details>
+
 <hr>
 
-[Proyecciones](https://github.com/nano871022/Finances/wiki/Proyecciones)
+### General
+- [Resumen](Resumen)
+- [Costos del Mes](Costos-del-Mes)
+- [Declaración DIAN](Declaración-DIAN)
+- [Configuración](Configuración)
+  - [Configuraciones de Aplicación](Configuraciones-de-Aplicación)
+  - [LLM Conexión](LLM-Conexión)
+  - [Cuenta Google, Backup y Restauración](Backup-Y-Restauración)
 
-<hr/>
-<details>
-<summary>
-<a href="https://github.com/nano871022/Finances/wiki/Pagos">Pagos</a>
-</summary>
+<hr>
 
-<details>
-<summary>
-    <a href="https://github.com/nano871022/Finances/wiki/Cuentas">Cuentas</a>
-</summary>
-       <a href="https://github.com/nano871022/Finances/wiki/Ingresos">Ingresos</a>
-</details>
+### Pagos
+- [Pagos](Pagos)
+  - [Cuentas](Cuentas)
+  - [Ingresos](Ingresos)
+  - [SMS de Pagos](SMS)
+  - [Correo de Pagos](Correo-Pagos)
+  - [Proyecciones](Proyecciones)
 
-<a href="https://github.com/nano871022/Finances/wiki/SMS">Lector Sms Pagos</a>
+<hr>
 
-</details>
-<hr/>
+### Créditos
+- [Créditos](Créditos)
 
-[Créditos](https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos)
+<hr>
 
-<hr/>
-<details>
-<summary>
-<a href="https://github.com/nano871022/Finances/wiki/Cr%C3%A9ditos">Pagos con Tarjeta de Crédito</a>
-</summary>
-<ul><li>
-    <a href="https://github.com/nano871022/Finances/wiki/Tarjeta-de-Cr%C3%A9dito-%E2%80%90-Configuraci%C3%B3n">Tarjeta Crédito</a>
-</li><li>
-    <a href="https://github.com/nano871022/Finances/wiki/Tasas">Tasas Compras Tarjeta Crédito</a>
-</li><li>
-    <a href="https://github.com/nano871022/Finances/wiki/Sms-%E2%80%90-Tarjeta-Cr%C3%A9dito">Sms</a>
-</li></ul>
-</details>
-<hr/>
+### Tarjeta de Crédito
+- [Tarjeta de Crédito](Tarjeta-de-Crédito)
+  - [Configuración de Tarjeta](Tarjeta-de-Crédito-‐-Configuración)
+  - [Tasas](Tasas)
+  - [SMS Tarjeta de Crédito](Sms-‐-Tarjeta-Crédito)
+  - [Correo Tarjeta de Crédito](Correo-Tarjeta-de-Crédito)
 
-[Básicos](https://github.com/nano871022/Finances/wiki/Basicos)
+<hr>
 
-[Backup y Restauración](https://github.com/nano871022/Finances/wiki/Backup-Y-Restauraci%C3%B3n)
+### Simuladores
+- [Simuladores](Simuladores)
+  - [Cuota Fija](Simulador-Crédito-Cuota-Fija)
+  - [Cuota Variable](Simulador-Cuota-Variable)
+  - [Listado de Simuladores](Listado-Simuladores)
 
-[Configuraciones de Aplicación](https://github.com/nano871022/Finances/wiki/Configuraciones-de-Aplicaci%C3%B3n)
+<hr>
 
-[Glosario](https://github.com/nano871022/Finances/wiki/Glosario)
-
-[Condicion/Conditional](https://github.com/nano871022/Finances/wiki/Condiciones---Conditional)
-
-[Privacidad/Privacity](https://github.com/nano871022/Finances/wiki/Privacidad---Privacity)
-
-[Lista Tareas](https://github.com/nano871022/Finances/wiki/Lista-Desarrollos)
+### Ayuda
+- [Conceptos básicos](Basicos)
+- [Glosario](Glosario)
+- [Lista de Desarrollos](Lista-Desarrollos)
+- [Condiciones de uso](Condiciones---Conditional)
+- [Privacidad](Privacidad---Privacity)

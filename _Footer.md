@@ -1,29 +1,7 @@
-<table align="center" >
-<tbody>
-<tr>
-<td rowspan="2">
+<div align="center">
 
-- App Personal Finances 
-  - Simuladores
-    - Cuota Variable
-    - Cuota Fija
-    - Listado Guardados
-  - Pagos con Tarjeta Débito / Efectivo
-    - Cuenta Bancaria
-      - Ingresos
-    - Lectura Sms
-  - Créditos
-  - Pagos con Tarjeta de Crédito
-    - Cuentas Tarjeta Crédito
-      - Configuraciones
-    - Lectura Sms
+**App Finanzas** — documentación de la aplicación Android de finanzas personales.
 
-</td>
+Personal Finances · Since 2022
 
-<td valign="top" align="right">
-Personal Finances  Since 2022
-</td>
-</tr>
-</tbody>
-</table>
-
+</div>

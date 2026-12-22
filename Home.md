@@ -1,15 +1,71 @@
-<table border="0"><tr><th scope="col" width="15%">
-<img src="https://github.com/nano871022/Finances/blob/master/app/src/main/ic_Finanzas_bg-playstore.png" width="150"/>
-</th><th scope="col">
-<h1> App Finanzas </h1>
-</th></tr>
-<tr><td colspan="3"  scope="row">
+<div align="center">
 
-Esta aplicación permite visualizar cuotas a pagar de un crédito si este es tomado, ingresando el valor del crédito, la tasa y a la cantidad de periodos a dejar la compra y este generará un valor de cuota para cada uno de los periodos, esto se realiza para cuota fija y variable.
+<img src="https://github.com/nano871022/Finances/blob/master/app/src/main/ic_Finanzas_bg-playstore.png" width="140"/>
 
-También está aplicación permite llevar el seguimiento de los gastos realizados en el mes en curso y indicar el valor de la cuota al final de la fecha de seguimiento además de ver los valores de todos los pagos cargados.
-</td></tr><tr><td></td><td>Opciones Menú Principal</td><td>Opciones Menú Adicional</td></tr>
-<tr><td></td>
-<td><img src="https://github.com/nano871022/Finances/blob/images-wiki/main_menu1.png" width="200"/></td>
-<td><img src="https://github.com/nano871022/Finances/blob/images-wiki/menu_settings1.png" width="200"/></td>
-</tr></table>
+# App Finanzas
+
+</div>
+
+Aplicación Android de **finanzas personales** para llevar el control de ingresos, pagos, créditos y tarjetas de crédito, simular escenarios y planear gastos futuros. Los datos se almacenan en el dispositivo y se pueden respaldar en la cuenta de Google del usuario.
+
+> Aplicación de uso personal. Ver [Condiciones de uso](Condiciones---Conditional) y [Privacidad](Privacidad---Privacity).
+
+## ¿Por dónde empiezo?
+
+Al abrir la app se muestra la pantalla **[Resumen](Resumen)**, con los totales del mes y dos botones principales:
+
+- **+**: crear un pago en efectivo, una compra con tarjeta o un avance.
+- **IA**: registrar una compra o pago escribiendo una frase (requiere configurar un proveedor LLM).
+
+Desde allí se navega de dos formas:
+
+| Menú | Cómo se abre | Qué contiene |
+|------|--------------|--------------|
+| **Menú lateral** | Icono de hamburguesa | Resumen, simuladores, lista de cálculos guardados, Proyecciones, Pagado, Creditos a Pagar, Compra Realizada, Declaración DIAN |
+| **Menú de configuración** | Barra superior (icono de opciones) | Pagos (verificación), Costos del Mes, y los grupos **Tarjetas de Crédito**, **Pagados**, **Configuración** y **Acerca de** |
+
+En cada página de esta wiki se indica la **ruta exacta** desde el inicio.
+
+## Módulos
+
+### [Pagos](Pagos)
+Pagos realizados con tarjeta débito, efectivo, QR, PSE o débitos automáticos.
+Incluye [Cuentas](Cuentas), [Ingresos](Ingresos), [SMS de Pagos](SMS), [Correo de Pagos](Correo-Pagos) y [Proyecciones](Proyecciones).
+
+### [Créditos](Créditos)
+Créditos reales de cuota fija: resumen, detalle, cuotas, tabla de amortización, adicionales, valores extra y períodos de gracia.
+
+### [Tarjeta de Crédito](Tarjeta-de-Crédito)
+Compras normales, avances de efectivo y compras de cartera. Incluye [configuración de tarjetas](Tarjeta-de-Crédito-‐-Configuración), [Tasas](Tasas), [SMS Tarjeta de Crédito](Sms-‐-Tarjeta-Crédito), [Correo Tarjeta de Crédito](Correo-Tarjeta-de-Crédito), compras recurrentes y todos los registros.
+
+### [Simuladores](Simuladores)
+Cálculos de cuota fija y cuota variable sin afectar los datos reales:
+[Cuota Fija](Simulador-Crédito-Cuota-Fija), [Cuota Variable](Simulador-Cuota-Variable) y [Listado de Simuladores](Listado-Simuladores).
+
+### Herramientas generales
+- [Resumen](Resumen) — pantalla inicial y widget «Resumen de Pagos».
+- [Costos del Mes](Costos-del-Mes) — ingresos y egresos del mes con desglose quincenal.
+- [Declaración DIAN](Declaración-DIAN) — proyección de la declaración de renta.
+
+### [Configuración](Configuración)
+[Configuraciones de Aplicación](Configuraciones-de-Aplicación), [LLM Conexión e Ingreso con IA](LLM-Conexión), [Cuenta Google, Backup y Restauración](Backup-Y-Restauración), [Acerca de](Configuración#acerca-de) y permisos.
+
+### Conceptos y ayuda
+- [Conceptos básicos](Basicos)
+- [Glosario](Glosario)
+- [Lista de Desarrollos](Lista-Desarrollos)
+- [Condiciones de uso](Condiciones---Conditional)
+- [Privacidad](Privacidad---Privacity)
+
+## Permisos que solicita la app
+
+- **SMS:** para leer y recibir mensajes que coincidan con las reglas configuradas y cargar pagos o compras automáticamente.
+- **Google Drive:** para backup, restauración y sincronización automática.
+- **Gmail (solo lectura):** para las reglas de lectura de correo.
+- **Internet:** para Google Drive, Gmail y la conexión LLM.
+
+## Notas sobre esta wiki
+
+- La documentación se basa en el código actual de la rama `feature/credit-fix-recap` del repositorio `nano871022/finances`.
+- Los nombres de menús y pantallas se mantienen tal como aparecen en la aplicación.
+- Las capturas de versiones anteriores se conservan cuando siguen siendo útiles; algunas pantallas pueden verse algo distintas según la versión instalada.

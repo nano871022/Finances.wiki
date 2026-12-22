@@ -1,11 +1,29 @@
-Esta aplicación es de uso personal, la aplicación no tiene la capacidad de compartir su información, todo queda almacenado en el dispositivo que es instalado y en el cual es ejecutado.
+# Privacidad
 
-Esta aplicación tiene la capacidad de leer los mensajes de texto de su dispositivo pero solo aquellos que sean configurados en los módulos de SMS los cuales usan la información para extraer el valor, la descripción y la fecha de la compara o pago realizado, pero esta configuración es suministrada por el usuario y no se comparte esta información con nadie y solo es suya.
+Esta aplicación es de uso personal. La información que se ingresa se almacena en el dispositivo donde está instalada y no se comparte con terceros.
 
-También tiene la capacidad de almacenar una copia de la información que se almacena pero solo en su cuenta de Google Drive, es un almacenamiento ofrecido por google para almacenar información de la aplicación utilizada a especie de backup por si necesita restablecer esta información en otro dispositivo, pero como tal solo es almacenado en su cuenta de google drive en la cual usted es el que administra esta información y por  lo tanto la aplicación no usa esta información que no sea para su dispositivo en el cual la tiene instalado. 
+## Datos y almacenamiento
 
-_This application is for personal use, the application does not have ability to shared your information, all keep save in your device in which was installed and which is runing._
+- Los datos financieros (cuentas, pagos, créditos, tarjetas, ingresos, proyecciones, etc.) se guardan localmente en el dispositivo.
+- La app puede crear una copia de respaldo en la cuenta de Google Drive del usuario. Esa copia queda bajo su control y solo se usa para restaurar la información en el mismo dispositivo u otro.
+- La información no se envía a servidores de terceros.
 
-_This application have ability to read sms from your device but it just read whose will be setting in the SMS module which use the information to get value, description and date of pucharse or payment made, but this setting is supplied by user and it does not shared the information with anybody and it just your data._
+## Lectura de SMS
 
-_Too it has ability to save a copy of information that was saved in device but it just saved in your Google Drive account, it's a repository supplied by Google for save information about applications, it look like a backup , maybe if it necessary for restablecement this information in other device, but it just a repository for your google drive account int which you management this information and therefore the application does not use this information that it is not for your device in which is not installed._
+La app puede leer los mensajes de texto del dispositivo, pero solo utiliza aquellos que coinciden con las reglas configuradas por el usuario en el módulo de SMS. De cada mensaje coincidente extrae el nombre, el valor y la fecha para crear un pago o una compra. El procesamiento se realiza localmente y el usuario decide qué números y patrones configurar.
+
+## Lectura de correo electrónico (Gmail)
+
+La app puede leer correos electrónicos de la cuenta de Gmail que el usuario autorice, únicamente para buscar los remitentes y patrones configurados por él. La autorización se concede mediante el flujo de Google y se puede revisar o retirar desde la cuenta de Google.
+
+## Inteligencia artificial (LLM)
+
+Si el usuario configura una conexión LLM (proveedor, API Key, URL y modelo), la app envía a ese proveedor los mensajes o textos necesarios para generar patrones de SMS/correo o interpretar una transacción escrita por el usuario. La conexión la configura y controla el propio usuario.
+
+## Google Drive
+
+El acceso a Google Drive se usa únicamente para respaldar y restaurar la base de datos de la aplicación.
+
+---
+
+*This application is for personal use. Your information is kept on your device and is not shared with third parties. SMS and Gmail access is limited to the rules you configure, data is processed locally, and Google Drive is used only for backup and restore. If you configure an LLM provider, the texts you submit are sent to that provider under your own settings.*

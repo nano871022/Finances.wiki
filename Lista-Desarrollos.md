@@ -1,27 +1,26 @@
-Lista de pendientes de mejoras y nuevas funcionalidades
+# Lista de Desarrollos
 
-- [X] Lector SMS tarjeta de créditos  ~~20/03/2024~~
-> [!NOTE] 
-> El lector de SMS necesita realizarse con [expresiones regulares](https://www.adictosaltrabajo.com/2015/01/29/regexsam/) 
-> Esta opción puede crearse multiples configuraciones para leer diferentes tipos de mensajes de los números del cual se llegan, además se pueden gardar para cargar compras normales, avances y compras de cartera.
-> Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
+Estado actual de las funcionalidades de la aplicación, según la versión documentada en esta wiki.
 
-- [X] Migración Pagos Nueva Interfaz  - ~~07/04/2024~~
-- [X] Lector SMS Pagos -  ~~07/04/2024~~
-> [!NOTE]
-> El lector de SMS necesita realizarse con [expresiones regulares](https://www.adictosaltrabajo.com/2015/01/29/regexsam/) 
-> Para probar la expresión puede usar [Regex 101 App](https://regex101.com/)
-- [ ] Connect to Google Drive para realizar Backup/Restore BD - pending
-> [!NOTE]
-> Se realiza la conexion a google drive para realizar backup y restauracion de la base de datos para poder cargar los datos en otros dispositivos
+## Implementado y documentado
 
-> [!WARNING]
-> La tarea ya se encuentra realizada pero no se ha logrado que el usuario de la aplicación pueda logearse
+- [x] **Resumen inicial** con totales de ingresos, pagos, créditos y tarjeta de crédito, gráfico y accesos rápidos. Ver [Resumen](Resumen).
+- [x] **Widget Resumen de Pagos** en la pantalla de inicio. Ver [Resumen](Resumen#widget-resumen-de-pagos).
+- [x] **Costos del Mes** con resumen mensual y desglose quincenal. Ver [Costos del Mes](Costos-del-Mes).
+- [x] **Pagos:** listado mensual por cuenta, períodos, formulario, pagos recurrentes, verificación de pagos e histórico. Ver [Pagos](Pagos).
+- [x] **Cuentas e ingresos recurrentes.** Ver [Cuentas](Cuentas) e [Ingresos](Ingresos).
+- [x] **Proyecciones de ahorro.** Ver [Proyecciones](Proyecciones).
+- [x] **Créditos reales:** resumen, detalle, formulario, amortización, adicionales, valores extra y períodos de gracia. Ver [Créditos](Créditos).
+- [x] **Tarjeta de crédito:** compras, avances, compra de cartera, períodos, amortización, recurrentes, todos los registros y restauración. Ver [Tarjeta de Crédito](Tarjeta-de-Crédito).
+- [x] **Simuladores** de cuota fija y cuota variable, con tabla de amortización y lista de simulaciones guardadas. Ver [Simuladores](Simuladores).
+- [x] **Lector SMS** de pagos y de tarjeta de crédito con expresiones regulares, validación contra mensajes reales y generación con IA. Ver [SMS de Pagos](SMS) y [SMS Tarjeta de Crédito](Sms-‐-Tarjeta-Crédito).
+- [x] **Lector de correo (Gmail)** de pagos y de tarjeta de crédito con patrones, consentimiento de Gmail, validación y generación con IA. Ver [Correo de Pagos](Correo-Pagos) y [Correo Tarjeta de Crédito](Correo-Tarjeta-de-Crédito).
+- [x] **Conexión LLM** (Gemini, DeepSeek, Grok, OpenRouter, Mistral) e **Ingreso con IA** desde Resumen. Ver [LLM Conexión](LLM-Conexión).
+- [x] **Cuenta Google:** backup, restauración y sincronización automática diaria. Ver [Cuenta Google, Backup y Restauración](Backup-Y-Restauración).
+- [x] **Declaración DIAN:** proyección de la declaración de renta. Ver [Declaración DIAN](Declaración-DIAN).
+- [x] **Configuraciones de la aplicación** y pantalla **Acerca de**. Ver [Configuración](Configuración).
 
-- [ ] Migración Créditos Nueva Interfaz
-- [ ] Migración Lista Créditos Nueva Interfaz
-- [ ] Migración Lista Periodos de Créditos Nueva Interfaz
-- [ ] Migración Navegación Nueva Interfaz
-- [ ] DIAN Impuesto simulador
-> [!NOTE]
-> Está opción mostrara un estimado de pago retención en la fuente según lo que debería pagar según los ingresos y egresos cargados en esta aplicación por ningún motivo esta información pretende ser el 100% de certera solo es una guía
+## Notas
+
+- Las funcionalidades pendientes o mejoras futuras se irán reflejando aquí cuando se integren en la aplicación.
+- Esta lista resume lo que el usuario puede encontrar hoy en la app; para el detalle de cada pantalla y su ruta, consultar las páginas enlazadas.
