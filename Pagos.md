@@ -1,9 +1,7 @@
 # Módulo de Pagos
 
 ## Objetivo
-
-Registrar y controlar los **pagos realizados desde cuentas bancarias o en efectivo** (débito, QR, PSE, retiros, pagos automáticos, etc.). El módulo permite:
-
+Registrar y controlar los pagos realizados desde cuentas bancarias o en efectivo (débito, QR, PSE, retiros, pagos automáticos, etc.). El módulo permite:
 - Llevar el listado de pagos por cuenta y por mes.
 - Consultar los periodos (años/meses) en los que se han registrado pagos y sus montos.
 - Crear pagos manualmente con el botón **+**.
@@ -18,7 +16,6 @@ Registrar y controlar los **pagos realizados desde cuentas bancarias o en efecti
 > - **Pagados** (Configuración > Pagados > Pagados): histórico agregado de solo lectura por año y mes.
 
 ## Ruta desde el inicio
-
 La pantalla inicial de la app es **Resumen**. Desde allí:
 
 | Pantalla | Ruta |
@@ -39,7 +36,6 @@ También se puede crear un pago en efectivo desde **Resumen** con el botón **+*
 ## Pantallas del módulo
 
 ### Pagado — resumen mensual por cuenta
-
 - **Ruta:** Menú lateral > **Pagado**.
 - **Qué muestra:**
   - Selector de **Cuenta** (cuentas activas).
@@ -53,8 +49,7 @@ También se puede crear un pago en efectivo desde **Resumen** con el botón **+*
 - **Si no hay cuentas:** la app pide crear una cuenta antes de usar el módulo.
 
 ### Lista de Pagos
-
-- **Ruta:** Menú lateral > **Pagado** > botón ver (ojo); o desde Periodos > Ver.
+- **Ruta:** Menú lateral > **Pagado** > botón ver (ojo); o desde **Periodos** > Ver.
 - **Qué muestra:**
   - Encabezado con el **Periodo** y el **Valor** total.
   - Pagos agrupados por mes, con el total de cada mes.
@@ -72,7 +67,6 @@ También se puede crear un pago en efectivo desde **Resumen** con el botón **+*
     - **Guardar:** almacena los días de lectura configurados.
 
 ### Formulario de pago (crear / editar)
-
 - **Ruta:** Lista de Pagos o Pagado > **+**; también desde **Resumen** > **+** > pago en efectivo.
 - **Campos:**
   - **Cuenta** (obligatoria).
@@ -84,15 +78,13 @@ También se puede crear un pago en efectivo desde **Resumen** con el botón **+*
 - Los pagos creados automáticamente por SMS o correo llevan el prefijo **(SMS)** o **(EMAIL)** en el nombre.
 
 ### Periodos
-
 - **Ruta:** Menú lateral > **Pagado** > botón calendario.
 - **Qué muestra:**
-  - Cantidad total de pagos y valor total de la cuenta.
+  - Cantidad total de pagos y **valor total** de la cuenta.
   - Lista de años expandible; al abrir un año se ven los meses con su cantidad y valor.
 - **Acciones:** expandir/colapsar años y usar **Ver** en un mes para abrir la Lista de Pagos de ese mes.
 
-### Pagos — verificación del mes
-
+### Verificación de pagos del mes
 - **Ruta:** Configuración (barra superior) > **Pagos**.
 - **Objetivo:** revisar y marcar los pagos del **mes actual**.
 - **Qué muestra:**
@@ -103,14 +95,12 @@ También se puede crear un pago en efectivo desde **Resumen** con el botón **+*
   - **Guardar:** crea los pagos recurrentes pendientes y actualiza los marcados.
   - **Pulsación larga** sobre un pago: muestra la opción **Eliminar** con confirmación.
 
-### Pagados — histórico por año y mes
-
+### Histórico de pagos (solo lectura)
 - **Ruta:** Configuración (barra superior) > **Pagados** > **Pagados**.
 - **Qué muestra:** cantidad y **Total Pagado**; lista de años expandible y, dentro de cada año, los meses con su cantidad y total.
 - **Acciones:** solo expandir/colapsar. Es una pantalla de consulta.
 
 ## Submódulos y páginas relacionadas
-
 - [Cuentas](Cuentas) — creación y administración de cuentas.
 - [Ingresos](Ingresos) — ingresos recurrentes por cuenta.
 - [SMS de Pagos](SMS) — lectura automática de pagos desde mensajes de texto.
@@ -118,7 +108,6 @@ También se puede crear un pago en efectivo desde **Resumen** con el botón **+*
 - [Proyecciones](Proyecciones) — metas y ahorro programado.
 
 ## Notas
-
 - Los pagos cargados automáticamente se deduplican por nombre, valor y fecha: si el mismo pago ya existe, no se vuelve a crear.
 - La lectura de SMS se hace tanto en tiempo real (cuando llega un mensaje) como por lotes al recargar la vista mensual.
 - La **Cuenta** es el eje del módulo: los pagos, ingresos y configuraciones de SMS/correo se asocian a una cuenta.

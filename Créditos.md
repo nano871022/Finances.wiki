@@ -1,14 +1,12 @@
 # Módulo de Créditos
 
 ## Objetivo
-
 Gestionar los **créditos reales** que el usuario tiene pendientes (normalmente de cuota fija): consultar cuánto se paga cada mes, el detalle por crédito, los periodos, la tabla de amortización, los cobros adicionales, los valores extra y los periodos de gracia.
 
-> **No confundir con los simuladores.** El **Simulador Cuota Fija** (menú lateral > **Cuota del Crédito**) y el **Simulador Cuota Variable** sirven para calcular escenarios y no crean créditos reales ni afectan esta sección. Ver [Simuladores](Simuladores).
+> **No confundir con los simuladores.** El **Simulador Cuota Fija** (menú lateral > **Cuota del Crédito**) y el **Simulador Cuota Variable** sirven para calcular escenarios y **no crean créditos reales** ni afectan esta sección. Ver [Simuladores](Simuladores).
 
 ## Ruta desde el inicio
-
-**Menú lateral > Creditos a Pagar**
+**Menú lateral > Creditos a Pagar**.
 
 Desde el resumen de créditos:
 
@@ -20,13 +18,12 @@ Desde el resumen de créditos:
 | Editar crédito | Detalle > menú del crédito > **Editar** |
 | Tabla de amortización | Detalle > menú del crédito > **Amortización** |
 | Adicionales | Detalle > menú del crédito > **Adicional**, o desde la tabla de amortización > **Adicional a Pagar** |
-| Valores extra | Tabla de amortización > **Valor extra** |
+| Valores extra | Tabla de amortización del crédito > **Valor extra** |
 | Periodo de gracia | Detalle > menú del crédito > **Periodo de Gracia** |
 
 ## Pantallas del módulo
 
 ### Creditos a Pagar — resumen de créditos
-
 - **Ruta:** Menú lateral > **Creditos a Pagar**.
 - **Qué muestra:**
   - **Cantidad** de créditos activos.
@@ -39,28 +36,26 @@ Desde el resumen de créditos:
   - **Periodos:** ver el histórico agregado por año y mes.
   - **Detalle:** abrir la lista de créditos.
   - **Agregar Crédito:** crear un crédito nuevo.
-- **Estados:** “Cargando Datos” y “No hay data que mostrar”.
+- **Estados:** "Cargando Datos" y "No hay data que mostrar".
 
 ### Detalle — lista de créditos
-
 - **Ruta:** Menú lateral > **Creditos a Pagar** > botón **Detalle**.
 - **Qué muestra:**
   - Resumen superior: **Deuda Total**, cantidad **#** de créditos y **Cuota Total**.
   - Créditos agrupados por año y mes de la fecha del crédito.
-  - Cada tarjeta muestra día, nombre y meses pagados / total de meses.
+  - Cada tarjeta muestra día, nombre y **meses pagados / total de meses**.
   - Al expandir un crédito: **Valor** del crédito, **Intereses** (tasa y tipo), **Cuota** (se muestra resaltada si el crédito está en periodo de gracia).
 - **Acciones:**
-  - **+ Agregar Crédito**.
+  - **+ Agregar Crédito.**
   - Menú de cada crédito:
-    - **Editar**
-    - **Adicional:** abre la lista de cobros adicionales del crédito.
-    - **Amortización:** abre la tabla de amortización.
-    - **Periodo de Gracia:** abre el popup para registrar uno.
+    - **Editar.**
+    - **Adicional:** lista de cobros adicionales del crédito.
+    - **Amortización:** tabla de amortización.
+    - **Periodo de Gracia:** abre popup para registrar uno.
     - **Eliminar:** confirma y borra el crédito.
     - **Eliminar Periodo de Gracia:** aparece cuando el crédito está en gracia; confirma y elimina el periodo.
 
 ### Periodos de créditos
-
 - **Ruta:** Menú lateral > **Creditos a Pagar** > botón **Periodos**.
 - **Qué muestra:**
   - Tarjetas por año con **Cantidad** de créditos y **Valor Pagado**.
@@ -68,8 +63,7 @@ Desde el resumen de créditos:
 - **Acciones:** solo expandir/colapsar. Es una vista de consulta de los valores agregados por mes.
 
 ### Formulario de crédito (crear / editar)
-
-- **Ruta:** desde Creditos a Pagar > **Agregar Crédito**, o Detalle > menú del crédito > **Editar**.
+- **Ruta:** Desde **Creditos a Pagar** > **Agregar Crédito**, o Detalle > menú del crédito > **Editar**.
 - **Campos:**
 
 | Campo | Descripción |
@@ -84,12 +78,11 @@ Desde el resumen de créditos:
 | **Valor de la Cuota** | Cuota calculada; se puede editar manualmente. |
 
 - **Acciones:**
-  - **Calcular cuota:** al completar valor, tasa, tipo de tasa y meses, la app calcula la cuota del crédito y la muestra en **Valor de la Cuota**.
+  - **Calcular cuota:** al completar valor, tasa, tipo de tasa y meses, la app calcula la cuota y la muestra en **Valor de la Cuota**.
   - **Limpiar:** borra los campos (la fecha vuelve a hoy).
   - **Guardar:** valida los campos, guarda el crédito nuevo o los cambios y vuelve atrás. Los campos deben estar completos y la cuota debe ser mayor que cero.
 
 ### Tabla de amortización del crédito
-
 - **Ruta:** Detalle > menú del crédito > **Amortización**.
 - **Qué muestra:**
   - Encabezado con **Fecha del Crédito**, **Periodos** y **Tasa** (con su tipo).
@@ -102,7 +95,6 @@ Desde el resumen de créditos:
   - **Adicional a Pagar:** abre la lista de adicionales del crédito.
 
 ### Adicionales del crédito
-
 - **Ruta:** Detalle > menú del crédito > **Adicional**, o Tabla de amortización > **Adicional a Pagar**.
 - **Qué muestra:**
   - Tabla con **#**, **Nombre** y **Valor** de cada cobro adicional.
@@ -110,7 +102,7 @@ Desde el resumen de créditos:
 - **Acciones:**
   - **+ Agregar:** abre el formulario de adicional.
   - Menú de cada fila: **Editar** y **Eliminar** (con confirmación).
-- **Formulario de adicional:**
+- **Formulario de Adicional:**
 
 | Campo | Descripción |
 |-------|-------------|
@@ -122,18 +114,16 @@ Desde el resumen de créditos:
 - El adicional se suma a la cuota del crédito en el resumen y en el detalle.
 
 ### Valores extra
-
 - **Ruta:** Tabla de amortización del crédito > **Valor extra**.
 - **Qué muestra:**
-  - Tabla con el número de cuota y el valor de cada pago extra aplicado al crédito.
+  - Tabla con el **número de cuota** y el **valor** de cada pago extra aplicado.
   - Pie con el **Total** de valores extra.
 - **Acciones:**
-  - **+**: abre el diálogo para agregar un valor extra.
+  - **+:** abre el diálogo para agregar un valor extra.
   - En el diálogo: indicar **número de cuota** y **valor**; **Guardar** o **Cancelar**.
 - El valor extra se suma al **Capital** de la cuota indicada en la tabla de amortización.
 
 ### Periodo de gracia
-
 - **Ruta:** Detalle > menú del crédito > **Periodo de Gracia**.
 - **Objetivo:** registrar meses en los que no se paga cuota del crédito.
 - **Campos:**
@@ -144,15 +134,19 @@ Desde el resumen de créditos:
 - **Efecto:** mientras el crédito está en gracia, en el detalle su cuota se muestra resaltada y el menú cambia: aparece **Eliminar Periodo de Gracia** y se ocultan **Periodo de Gracia** y **Eliminar**.
 
 ## Conceptos clave
-
 - **Cuota fija:** la cuota del crédito es la misma cada mes.
 - **Tasa:** se puede ingresar como EA, EM, NA o NM; la app la convierte para el cálculo de intereses. Ver [Glosario](Glosario).
 - **Adicionales:** cobros que se suman a la cuota (por ejemplo, seguros).
 - **Valores extra:** abonos extraordinarios a una cuota que reducen capital.
 - **Periodo de gracia:** meses sin pago de cuota.
 
-## Notas
-
-- Los créditos reales se calculan con **cuota fija**.
-- El periodo consultado en el resumen y en el detalle es el **mes actual**; las pantallas no tienen selector de mes.
-- Para calcular un crédito sin crearlo, usar el [Simulador Crédito Cuota Fija](Simulador-Crédito-Cuota-Fija).
+## Submódulos y páginas relacionadas
+- [Créditos](Créditos) — módulo principal
+- [Detalle de Créditos](Detalle-de-Creditos)
+- [Formulario de Crédito](Formulario-de-Credito)
+- [Amortización de Crédito](Amortizacion-de-Credito)
+- [Adicionales de Crédito](Adicionales-de-Credito)
+- [Valores Extra](Valores-Extra)
+- [Periodo de Gracia](Periodo-de-Gracia)
+- [Periodos de Créditos](Periodos-de-Creditos)
+- [Glosario](Glosario)

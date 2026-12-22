@@ -6,7 +6,7 @@ Estado actual de las funcionalidades de la aplicación, según la versión docum
 
 - [x] **Resumen inicial** con totales de ingresos, pagos, créditos y tarjeta de crédito, gráfico y accesos rápidos. Ver [Resumen](Resumen).
 - [x] **Widget Resumen de Pagos** en la pantalla de inicio. Ver [Resumen](Resumen#widget-resumen-de-pagos).
-- [x] **Costos del Mes** con resumen mensual y desglose quincenal. Ver [Costos del Mes](Costos-del-Mes).
+- [x] **Costos del Mes** con resumen mensual y desglose quincenal. Ver [Costos-del-Mes](Costos-del-Mes).
 - [x] **Pagos:** listado mensual por cuenta, períodos, formulario, pagos recurrentes, verificación de pagos e histórico. Ver [Pagos](Pagos).
 - [x] **Cuentas e ingresos recurrentes.** Ver [Cuentas](Cuentas) e [Ingresos].
 - [x] **Proyecciones de ahorro.** Ver [Proyecciones](Proyecciones).
