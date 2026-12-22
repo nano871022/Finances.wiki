@@ -59,12 +59,5 @@
 
 <hr>
 
-### Ayuda
-- [Conceptos básicos](Basicos)
-- [Glosario](Glosario)
-- [Primeros pasos](Primeros-Pasos)
-- [Carga automática](Carga-Automatica)
-- [Preguntas frecuentes](Preguntas-Frecuentes)
-- [Mapa de navegación](Mapa-de-Navegacion) — *en construcción*
-- [Condiciones de uso](Condiciones---Conditional)
-- [Privacidad](Privacidad---Privacity)
+### Mapa de navegación
+- [Mapa de navegación](Mapa-de-Navegacion)
