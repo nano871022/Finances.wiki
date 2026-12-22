@@ -8,8 +8,8 @@ Al abrir la app se muestra **Resumen**, un tablero con los totales del mes (ingr
 
 ## Navegación
 
-- **Menú lateral (hamburguesa):** acceso directo a Resumen, simuladores, lista de cálculos guardados, Proyecciones, Pagado, Créditos a Pagar, Compra Realizada, Declaración DIAN.
-- **Menú de configuración (barra superior):** Pagos (verificación), Costos del Mes y los grupos **Tarjetas de Crédito**, **Pagados** y **Configuración**.
+- **Menú lateral (hamburguesa):** acceso directo a Resumen, simuladores, lista de cálculos guardados, Proyecciones, Pagado, Créditos a Pagar, Compra Realizada, Declaración DIAN, y ahora también: **[Pagado](Pagado)**, **[Lista de Pagos](Lista-de-Pagos)**, **[Primeros pasos](Primeros-Pasos)**, **[Carga automática](Carga-Automatica)**, **[Preguntas frecuentes](Preguntas-Frecuentes)**.
+- **Menú de configuración (barra superior):** Pagos (verificación), Costos del Mes, y los grupos **Tarjetas de Crédito**, **Pagados** y **Configuración**.
 
 Los detalles de cada ruta están en cada página de módulo.
 
@@ -37,3 +37,9 @@ Herramientas de cálculo para comparar créditos o compras antes de adquirirlos,
 ## Periodos
 
 Los pagos, cuotas y compras se agrupan por mes o periodo. Las pantallas suelen mostrar el periodo actual y permiten consultar periodos anteriores. Ver [Glosario](Glosario).
+
+## Secciones transversales (nuevas)
+
+- **[Primeros pasos](Primeros-Pasos)** — guía de ingreso inicial.
+- **[Carga automática](Carga-Automatica)** — SMS, correo e IA.
+- **[Preguntas frecuentes](Preguntas-Frecuentes)** — dudas comunes.

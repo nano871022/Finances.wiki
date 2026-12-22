@@ -2,6 +2,7 @@
 
 <img src="https://github.com/nano871022/Finances/blob/master/app/src/main/ic_Finanzas_bg-playstore.png" width="140"/>
 
+
 # App Finanzas
 
 </div>
@@ -21,7 +22,7 @@ Desde allí se navega de dos formas:
 
 | Menú | Cómo se abre | Qué contiene |
 |------|--------------|--------------|
-| **Menú lateral** | Icono de hamburguesa | Resumen, simuladores, lista de cálculos guardados, Proyecciones, Pagado, Creditos a Pagar, Compra Realizada, Declaración DIAN |
+| **Menú lateral** | Icono de hamburguesa | Resumen, simuladores, lista de cálculos guardados, Proyecciones, Pagado, Créditos a Pagar, Compra Realizada, Declaración DIAN, y ahora también: **[Pagado](Pagado)**, **[Lista de Pagos](Lista-de-Pagos)**, **[Primeros pasos](Primeros-Pasos)**, **[Carga automática](Carga-Automatica)**, **[Preguntas frecuentes](Preguntas-Frecuentes)** |
 | **Menú de configuración** | Barra superior (icono de opciones) | Pagos (verificación), Costos del Mes, y los grupos **Tarjetas de Crédito**, **Pagados**, **Configuración** y **Acerca de** |
 
 En cada página de esta wiki se indica la **ruta exacta** desde el inicio.
@@ -30,13 +31,13 @@ En cada página de esta wiki se indica la **ruta exacta** desde el inicio.
 
 ### [Pagos](Pagos)
 Pagos realizados con tarjeta débito, efectivo, QR, PSE o débitos automáticos.
-Incluye [Cuentas](Cuentas), [Ingresos](Ingresos), [SMS de Pagos](SMS), [Correo de Pagos](Correo-Pagos) y [Proyecciones](Proyecciones).
+Incluye [Pagado](Pagado), [Cuentas](Cuentas), [Ingresos](Ingresos), [SMS de Pagos](SMS), [Correo de Pagos](Correo-Pagos) y [Proyecciones](Proyecciones).
 
 ### [Créditos](Créditos)
 Créditos reales de cuota fija: resumen, detalle, cuotas, tabla de amortización, adicionales, valores extra y períodos de gracia.
 
 ### [Tarjeta de Crédito](Tarjeta-de-Crédito)
-Compras normales, avances de efectivo y compras de cartera. Incluye [configuración de tarjetas](Tarjeta-de-Crédito-‐-Configuración), [Tasas](Tasas), [SMS Tarjeta de Crédito](Sms-‐-Tarjeta-Crédito), [Correo Tarjeta de Crédito](Correo-Tarjeta-de-Crédito), compras recurrentes y todos los registros.
+Compras normales, avances de efectivo y compras de cartera. Incluye [configuración de tarjetas](Configuraciones-adicionales-Tarjeta), [Tasas](Tasas), [SMS Tarjeta de Crédito](Sms-‐-Tarjeta-Crédito), [Correo Tarjeta de Crédito](Correo-Tarjeta-de-Crédito), compras recurrentes y todos los registros.
 
 ### [Simuladores](Simuladores)
 Cálculos de cuota fija y cuota variable sin afectar los datos reales:
@@ -46,9 +47,10 @@ Cálculos de cuota fija y cuota variable sin afectar los datos reales:
 - [Resumen](Resumen) — pantalla inicial y widget «Resumen de Pagos».
 - [Costos del Mes](Costos-del-Mes) — ingresos y egresos del mes con desglose quincenal.
 - [Declaración DIAN](Declaración-DIAN) — proyección de la declaración de renta.
-
-### [Configuración](Configuración)
-[Configuraciones de Aplicación](Configuraciones-de-Aplicación), [LLM Conexión e Ingreso con IA](LLM-Conexión), [Cuenta Google, Backup y Restauración](Backup-Y-Restauración), [Acerca de](Configuración#acerca-de) y permisos.
+- [Configuración](Configuración) — [Configuraciones de Aplicación](Configuraciones-de-Aplicación), [LLM Conexión e Ingreso con IA](LLM-Conexión), [Cuenta Google, Backup y Restauración](Backup-Y-Restauración), [Acerca de](Acerca-de) y permisos.
+- [Primeros pasos](Primeros-Pasos) — guía de ingreso inicial.
+- [Carga automática](Carga-Automatica) — SMS, correo e IA.
+- [Preguntas frecuentes](Preguntas-Frecuentes).
 
 ### Conceptos y ayuda
 - [Conceptos básicos](Basicos)
@@ -69,3 +71,4 @@ Cálculos de cuota fija y cuota variable sin afectar los datos reales:
 - La documentación se basa en el código actual de la rama `feature/credit-fix-recap` del repositorio `nano871022/finances`.
 - Los nombres de menús y pantallas se mantienen tal como aparecen en la aplicación.
 - Las capturas de versiones anteriores se conservan cuando siguen siendo útiles; algunas pantallas pueden verse algo distintas según la versión instalada.
+- Las páginas con U+2010 `‐` en el nombre se conservaron para no romper enlaces externos: `Sms-‐-Tarjeta-Crédito.md`, `Tarjeta-de-Crédito-‐-Configuración.md`.
